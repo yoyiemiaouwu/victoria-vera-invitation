@@ -1,0 +1,4 @@
+[[redirects]]
+  from = "/api/*"
+  to = "https://victoria-vera-invitation.onrender.com/api/:splat"
+  status = 200
